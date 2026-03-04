@@ -1,0 +1,15 @@
+PROGRAM  Sum(INPUT, OUTPUT);
+VAR
+ X, Y, Z: LONGINT;
+BEGIN
+  ASSIGN(INPUT, 'input.txt');
+  RESET(INPUT);
+  ASSIGN(OUTPUT, 'output.txt');
+  REWRITE(OUTPUT);
+  READLN(X, Y, Z);
+  IF X + Y = Z
+  THEN
+    WRITELN('YES')
+  ELSE
+    WRITELN('NO')
+END.
